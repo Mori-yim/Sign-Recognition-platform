@@ -1,13 +1,13 @@
 # Sign-Recognition-platform
-# 🤟 CASL Sign Platform — Reconnaissance de la langue des signes par Intelligence Artificielle
+#  CASL Sign Platform — Reconnaissance de la langue des signes par Intelligence Artificielle
 
-\<p align="center">   \<strong>Une plateforme intelligente de reconnaissance de signes basée sur le Deep Learning et la vision par ordinateur.\</strong> \</p>
+<p align="center">   <strong>Une plateforme intelligente de reconnaissance de signes basée sur le Deep Learning et la vision par ordinateur.</strong> </p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Project-Academic%20%26%20Research-blue](https://img.shields.io/badge/Project-Academic%20%26%20Research-blue)" alt="Project">   \<img src="[https://img.shields.io/badge/AI-Deep%20Learning-purple](https://img.shields.io/badge/AI-Deep%20Learning-purple)" alt="AI">   \<img src="[https://img.shields.io/badge/Backend-Spring%20Boot-green](https://img.shields.io/badge/Backend-Spring%20Boot-green)" alt="Spring Boot">   \<img src="[https://img.shields.io/badge/Frontend-React-61DAFB](https://img.shields.io/badge/Frontend-React-61DAFB)" alt="React">   \<img src="[https://img.shields.io/badge/Inference-FastAPI-009688](https://img.shields.io/badge/Inference-FastAPI-009688)" alt="FastAPI">   \<img src="[https://img.shields.io/badge/Database-PostgreSQL-336791](https://img.shields.io/badge/Database-PostgreSQL-336791)" alt="PostgreSQL"> \</p>
+<p align="center">   <img src="[https://img.shields.io/badge/Project-Academic%20%26%20Research-blue](https://img.shields.io/badge/Project-Academic%20%26%20Research-blue)" alt="Project">   \<img src="[https://img.shields.io/badge/AI-Deep%20Learning-purple](https://img.shields.io/badge/AI-Deep%20Learning-purple)" alt="AI">   \<img src="[https://img.shields.io/badge/Backend-Spring%20Boot-green](https://img.shields.io/badge/Backend-Spring%20Boot-green)" alt="Spring Boot">   \<img src="[https://img.shields.io/badge/Frontend-React-61DAFB](https://img.shields.io/badge/Frontend-React-61DAFB)" alt="React">   \<img src="[https://img.shields.io/badge/Inference-FastAPI-009688](https://img.shields.io/badge/Inference-FastAPI-009688)" alt="FastAPI">   \<img src="[https://img.shields.io/badge/Database-PostgreSQL-336791](https://img.shields.io/badge/Database-PostgreSQL-336791)" alt="PostgreSQL"> \</p>
 
 ---
 
-## 📌 1. Présentation du projet
+##  1. Présentation du projet
 
 **CASL Sign Platform** est une application web intelligente conçue pour reconnaître automatiquement certains gestes de la langue des signes à partir de séquences vidéo.
 
@@ -17,7 +17,7 @@ L'utilisateur peut soumettre une vidéo ou utiliser une caméra compatible afin 
 
 Le projet s'appuie sur le jeu de données **CASL-W60** et sur une architecture combinant une application web, une API métier et un service spécialisé dans l'inférence du modèle d'intelligence artificielle.
 
-### 🎯 Objectif principal
+###  Objectif principal
 
 Concevoir une solution numérique capable de faciliter la compréhension et la communication autour de certains signes, en proposant une reconnaissance automatisée de gestes isolés.
 
