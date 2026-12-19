@@ -3,8 +3,10 @@
 
 <p align="center">   <strong>Une plateforme intelligente de reconnaissance de signes basée sur le Deep Learning et la vision par ordinateur.</strong> </p>
 
-<p align="center"><img src="[https://img.shields.io/badge/Project-Academic%20%26%20Research-blue](https://img.shields.io/badge/Project-Academic%20%26%20Research-blue)" alt="Project">   <img src="[https://img.shields.io/badge/AI-Deep%20Learning-purple](https://img.shields.io/badge/AI-Deep%20Learning-purple)" alt="AI">   
-  <img src="[https://img.shields.io/badge/Backend-Spring%20Boot-green](https://img.shields.io/badge/Backend-Spring%20Boot-green)" alt="Spring Boot">   
+<p align="center">
+  <img src="[https://img.shields.io/badge/Project-Academic%20%26%20Research-blue](https://img.shields.io/badge/Project-Academic%20%26%20Research-blue)" alt="Project">   
+  <img src="[https://img.shields.io/badge/AI-Deep%20Learning-purple](https://img.shields.io/badge/AI-Deep%20Learning-purple)" alt="AI">   
+<img src="[https://img.shields.io/badge/Backend-Spring%20Boot-green](https://img.shields.io/badge/Backend-Spring%20Boot-green)" alt="Spring Boot">   
   <img src="[https://img.shields.io/badge/Frontend-React-61DAFB](https://img.shields.io/badge/Frontend-React-61DAFB)" alt="React">   
   <img src="[https://img.shields.io/badge/Inference-FastAPI-009688](https://img.shields.io/badge/Inference-FastAPI-009688)" alt="FastAPI">   
   <img src="[https://img.shields.io/badge/Database-PostgreSQL-336791](https://img.shields.io/badge/Database-PostgreSQL-336791)" alt="PostgreSQL"> </p>
