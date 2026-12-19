@@ -31,7 +31,7 @@ Concevoir une solution numérique capable de faciliter la compréhension et la c
 
 ---
 
-## 🎯 2. Objectifs spécifiques
+##  2. Objectifs spécifiques
 
 Le projet poursuit les objectifs suivants :
 
@@ -47,7 +47,7 @@ Le projet poursuit les objectifs suivants :
 
 ---
 
-## 🤟 3. Les 10 signes pris en charge
+##  3. Les 10 signes pris en charge
 
 La version actuelle du projet se concentre sur les dix classes suivantes :
 
@@ -68,7 +68,7 @@ L'objectif est de permettre au modèle d'identifier correctement ces gestes à p
 
 ---
 
-## 🧠 4. Approche d'intelligence artificielle
+##  4. Approche d'intelligence artificielle
 
 Le système repose sur une chaîne de traitement combinant la vision par ordinateur et l'apprentissage profond.
 
